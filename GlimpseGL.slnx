@@ -1,4 +1,7 @@
 <Solution>
+  <Folder Name="/tests/">
+    <File Path="tests\ClearAndPresent.cs" />
+  </Folder>
   <Project Path="src/GlimpseGL.GL33/GlimpseGL.GL33.csproj" />
   <Project Path="src/GlimpseGL/GlimpseGL.csproj" />
 </Solution>
