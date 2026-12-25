@@ -26,11 +26,11 @@ if (context.IsNull)
 if (!SDL.GLMakeCurrent(window, context))
     throw new Exception($"Failed to make current: {SDL.GetError()}");
     
-GL gl = new GL(new GL33Backend(SDL.GLGetProcAddress, interval =>
+GL gl = new GL33Renderer(SDL.GLGetProcAddress, interval =>
 {
     SDL.GLSetSwapInterval(interval);
     SDL.GLSwapWindow(window);
-}));
+});
 
 bool running = true;
 while (running)
